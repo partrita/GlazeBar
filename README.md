@@ -16,7 +16,7 @@ Next-Generation High-Performance Tiling Window Management & System Status Suite 
 
 ## 📌 개요 (Overview)
 
-GlazeBar는 Windows 11 환경을 위한 초경량·고성능 Rust 기반 네이티브 상태 표시줄(Top Bar)과 안정화 패치가 적용된 타이밍 윈도우 매니저(GlazeWM 3.10.1-glazebar.2)를 결합한 올인원 데스크톱 환경 솔루션입니다.
+GlazeBar는 Windows 11 환경을 위한 초경량·고성능 Rust 기반 네이티브 상태 표시줄(Top Bar)과 안정화 패치가 적용된 타일링 윈도우 매니저(GlazeWM 3.10.1-glazebar.2)를 결합한 올인원 데스크톱 환경 솔루션입니다.
 
 > 💡 원작자 크레딧 (Original Author & Upstream):  
 > 본 프로젝트는 [lamininA1/GlazeBar](https://github.com/lamininA1/GlazeBar)의 원작을 기반으로 포크 및 발전시킨 프로젝트입니다. 훌륭한 초기 아키텍처와 아이디어를 제공해 주신 원작자 [lamininA1](https://github.com/lamininA1)님께 깊은 감사를 표합니다.
