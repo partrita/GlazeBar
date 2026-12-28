@@ -188,7 +188,7 @@ fn get(row: &IWbemClassObject, name: &str) -> Result<VARIANT> {
     Ok(value)
 }
 fn text(row: &IWbemClassObject, name: &str) -> Result<String> {
-    Ok(BSTR::try_from(&get(row, name)?)?.to_string())
+    Ok(BSTR::try_from(&get(row, name)?)?.display().to_string())
 }
 fn normalize_id(id: &str) -> String {
     let id = id.replace('#', "\\").to_uppercase();

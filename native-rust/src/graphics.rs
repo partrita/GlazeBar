@@ -308,8 +308,11 @@ impl Canvas<'_> {
                 (col >> 16) & 255
             );
             let svg = svg.replace("currentColor", &css);
-            let Ok(tree) = resvg::usvg::Tree::from_str(&svg, &resvg::usvg::Options::default())
-            else {
+            let Ok(tree) = resvg::usvg::Tree::from_str(
+                &svg,
+                &resvg::usvg::Options::default(),
+                &resvg::usvg::Resolvers::default(),
+            ) else {
                 return;
             };
             let Some(mut pixels) = resvg::tiny_skia::Pixmap::new(r.w as u32, r.h as u32) else {
