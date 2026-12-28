@@ -171,12 +171,12 @@ impl Reader {
             {
                 if let Some((rate, flags)) = self.rate() {
                     b.Rate = rate as u32;
-                    b.Charging = flags & 4 != 0;
-                    b.Discharging = flags & 2 != 0;
+                    b.Charging = u8::from(flags & 4 != 0);
+                    b.Discharging = u8::from(flags & 2 != 0);
                 }
-                s.battery = b.BatteryPresent;
-                s.charging = b.Charging;
-                s.discharging = b.Discharging;
+                s.battery = b.BatteryPresent != 0;
+                s.charging = b.Charging != 0;
+                s.discharging = b.Discharging != 0;
                 s.known = b.Rate != 0x80000000 && b.Rate != u32::MAX;
                 s.full = b.MaxCapacity as f64 / 1000.;
                 s.remaining = b.RemainingCapacity as f64 / 1000.;
