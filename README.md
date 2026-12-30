@@ -21,6 +21,14 @@ GlazeBar는 Windows 11 환경을 위한 초경량·고성능 Rust 기반 네이�
 > 💡 원작자 크레딧 (Original Author & Upstream):  
 > 본 프로젝트는 [lamininA1/GlazeBar](https://github.com/lamininA1/GlazeBar)의 원작을 기반으로 포크 및 발전시킨 프로젝트입니다. 훌륭한 초기 아키텍처와 아이디어를 제공해 주신 원작자 [lamininA1](https://github.com/lamininA1)님께 깊은 감사를 표합니다.
 
+### 원본(`lamininA1/GlazeBar`) 대비 주요 차별점
+
+- **광범위한 테마 동기화 생태계**: Windows Terminal·VS Code·Codex CLI에 더해 WezTerm, Alacritty, Rio, Hyper, PuTTY, Git Bash, PowerShell/PSReadLine, Starship, Zed, Neovim, JetBrains IDE, Bat/Delta, Firefox/Chrome/Edge, Claude Code·OpenCode·Antigravity까지 일괄 동기화
+- **상단바 커스터마이징 확장**: 시간/날짜 표시 포맷 및 상단바 투명도(0%~100%) 조절 옵션 지원
+- **다중 모니터·자동 배치 가이드**: `bind_to_monitor` / `keep_alive` 작업공간 고정 및 `window_rules` 예제(KakaoTalk, Discord 등) 문서화
+- **최신 의존성 및 보안 정리**: `windows`/`windows-sys` 0.101, `resvg` 0.51, `ureq` 3.6, `serde` 1.0.230 호환성 반영 및 오픈 이슈 0건 유지
+
+
 기존 웹 기술(WebView2/Chromium) 기반 상태 표시줄의 높은 자원 점유율(수백 MB 메모리 소모)을 극복하기 위해, 전체 런타임을 순수 Rust와 Win32 Direct2D 네이티브 엔진으로 재설계했습니다. 최소한의 리소스만으로 반응 속도가 뛰어난 윈도우 관리 및 전체 데스크톱 생태계 테마 동기화 환경을 제공합니다.
 
 ## ⚡ 벤치마크 및 리소스 성능 (Performance)
